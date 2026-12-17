@@ -1,16 +1,1 @@
-services:
-    - type: web
-    name: twlexfly
-    runtime: node
-    plan: free
-    buildCommand: ""
-    startCommand: node server.mjs
-    envVars:
-            - key: NODE_VERSION
-        value: "24"
-            - key: COOKIE_SECURE
-        value: "1"
-            - key: TWLEX_ADMIN_EMAIL
-        sync: false
-            - key: TWLEX_ADMIN_PASSWORD
-        sync: false
+{"services":[{"type":"web","name":"twlexfly","runtime":"node","plan":"free","buildCommand":"","startCommand":"node server.mjs","envVars":[{"key":"NODE_VERSION","value":"24"},{"key":"COOKIE_SECURE","value":"1"},{"key":"TWLEX_ADMIN_EMAIL","sync":false},{"key":"TWLEX_ADMIN_PASSWORD","sync":false}]}]}
